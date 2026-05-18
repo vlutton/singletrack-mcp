@@ -1,0 +1,35 @@
+{
+  "name": "@singletrack/mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol Server for the Singletrack execution framework",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "singletrack",
+    "prompt-server",
+    "agentic-workflow"
+  ],
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "singletrack-mcp": "./build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node build/index.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
