@@ -1,13 +1,13 @@
 {
   "name": "@singletrack/mcp-server",
-  "version": "1.0.0",
-  "description": "Model Context Protocol Server for the Singletrack execution framework",
+  "version": "2.0.0",
+  "description": "MCP server for the Singletrack intake flow: prompts, the record and the queue",
   "keywords": [
     "mcp",
     "model-context-protocol",
     "singletrack",
-    "prompt-server",
-    "agentic-workflow"
+    "intake",
+    "agent-skills"
   ],
   "license": "ISC",
   "type": "module",
@@ -20,16 +20,23 @@
   "scripts": {
     "build": "tsc",
     "prepare": "npm run build",
-    "start": "node build/index.js"
+    "start": "node build/index.js",
+    "test": "node --import tsx --test test/*.test.ts"
   },
   "publishConfig": {
     "access": "public"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "singletrack-skill": "github:vlutton/singletrack-skill#v2.0.0",
+    "zod": "^4.0.0"
   },
   "devDependencies": {
-    "typescript": "^5.0.0",
-    "@types/node": "^20.0.0"
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
